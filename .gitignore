@@ -1,0 +1,64 @@
+```
+# Build system
+build/
+.gradle/
+target/
+
+# Dependencies
+.libs/
+node_modules/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Android specific
+*.apk
+*.aar
+*.dex
+local.properties
+gradle-wrapper.properties
+
+# Kotlin/Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.so
+*.dll
+*.dylib
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Coverage reports
+coverage/
+*.coverage
+htmlcov/
+
+# Python related (in case of mixed projects)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+.pytest_cache/
+.mypy_cache/
+```
